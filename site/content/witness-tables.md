@@ -20,16 +20,17 @@ promise much since our witness network is a work-in-progress service.
 
 ## Testing
 
-| Operator           | Configures             | About page                                     |
-| ------------------ | ---------------------- | ---------------------------------------------- |
-| Elias Rudberg      | [testing/log-list.1][] | https://witness1.smartit.nu/witness1/about.txt |
-| Florian Larysch    | [testing/log-list.1][] | https://remora.n621.de                         |
-| IPng Networks GmbH | [testing/log-list.1][] | https://ipng.ch/s/ct/#witness                  |
-| Markovian Protocol | [testing/log-list.1][] | https://witness.markovianprotocol.com/about    |
-| mw                 | [testing/log-list.1][] | https://ripley.0x6d77.org/w/about              |
-| rgdd               | [testing/log-list.1][] | https://www.rgdd.se/poc-witness/about          |
-| tta                | [testing/log-list.1][] | https://wit26n0.testing.archive.rip/about.txt  |
-| TrustFabric        | [testing/log-list.1][] | https://transparency.dev/witnesses/            |
+| Operator           | Configures             | About page                                        |
+| ------------------ | ---------------------- | ------------------------------------------------- |
+| Elias Rudberg      | [testing/log-list.1][] | https://witness1.smartit.nu/witness1/about.txt    |
+| Florian Larysch    | [testing/log-list.1][] | https://remora.n621.de                            |
+| IPng Networks GmbH | [testing/log-list.1][] | https://ipng.ch/s/ct/#witness                     |
+| Markovian Protocol | [testing/log-list.1][] | https://witness.markovianprotocol.com/about       |
+| mw                 | [testing/log-list.1][] | https://ripley.0x6d77.org/w/about                 |
+| rgdd               | [testing/log-list.1][] | https://www.rgdd.se/poc-witness/about             |
+| skyevg             | [testing/log-list.1][] | https://kruidnoten.t.skye.is-quite.gay/about.html |
+| tta                | [testing/log-list.1][] | https://wit26n0.testing.archive.rip/about.txt     |
+| TrustFabric        | [testing/log-list.1][] | https://transparency.dev/witnesses/               |
 
 **Warning:** these witnesses are just trying things out, or are otherwise just
 development and test witnesses that come and go, break, etc.  Let us know if
